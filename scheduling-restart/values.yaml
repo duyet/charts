@@ -6,7 +6,7 @@ image:
   repository: bitnami/kubectl
   pullPolicy: IfNotPresent
   # image.tag -- Digest-pinned kubectl image; update the digest explicitly to upgrade.
-  tag: "latest@sha256:b29d8c1665b70817259ceecaea16ab27aab6368b48daf485d19436c809067492"
+  tag: "latest@sha256:2e3118eead7cc4090a4a682f39b6532e8788955b3560e24694255d5bf6760e07"
 
 imagePullSecrets: []
 nameOverride: ""
